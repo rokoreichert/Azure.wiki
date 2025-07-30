@@ -1,6 +1,3 @@
-Welcome to the Azure wiki!
-# Documentação do Script Python: Mapeamento de Fluxo no Azure DevOps
-
 ## 🔖 Objetivo
 
 O objetivo principal deste script é realizar um **mapeamento completo da estrutura de trabalho (Kanban Boards)** dos projetos e squads dentro de uma organização no Azure DevOps. Ele extrai informações sobre:
