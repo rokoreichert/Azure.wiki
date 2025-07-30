@@ -1,5 +1,3 @@
-# Documentação do Script Python: Coleta de Teams e Area Paths no Azure DevOps
-
 ## Objetivo
 
 Este script tem como objetivo extrair informações dos times (Teams) e suas respectivas áreas (Area Paths) de um ou mais projetos no Azure DevOps. O resultado é salvo em dois arquivos de saída: um em formato CSV e outro em Excel (XLSX).
