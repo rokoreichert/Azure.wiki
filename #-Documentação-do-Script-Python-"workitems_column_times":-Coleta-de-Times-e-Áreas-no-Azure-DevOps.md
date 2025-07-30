@@ -91,16 +91,5 @@ python workitems_column_times.py
 - **403 Forbidden**: PAT sem permissões suficientes
 - **404 Not Found**: projeto ou time não encontrado
 
----
 
-## 🚀 Sugestões de Evolução
-
-- Converter para Azure Function ou Lambda e agendar execuções periódicas
-- Salvar os dados em banco relacional
-- Criar API de consulta ou dashboard via Streamlit
-- Integrar com Power BI com atualização automatizada
-
----
-
-Para mais detalhes sobre o funcionamento interno, consulte o código-fonte ou fale com o time de BI.
 
