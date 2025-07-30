@@ -109,7 +109,4 @@ python3 script_fluxo.py
 - Facilita auditorias e comparações entre squads.
 - Permite integração com Power BI para dashboards gerenciais.
 
----
-
-Se quiser expandir esse script para capturar métricas de cards (work items), posso te ajudar a evoluí-lo também!
 
